@@ -1,0 +1,114 @@
+:root {
+  --bg-gradient: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  --primary-color: #7B2CBF;       
+  --primary-hover: #9D4EDD;       
+  --text-main: #240046;           
+  --card-bg: #ffffff;
+  --shadow: 0 8px 30px rgba(123, 44, 191, 0.1);
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: var(--bg-gradient);
+  min-height: 100vh;
+  color: var(--text-main);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 500px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.quiz-card {
+  background: var(--card-bg);
+  border-radius: 24px;
+  padding: 40px 30px;
+  box-shadow: var(--shadow);
+  text-align: center;
+  border: 1px solid rgba(123, 44, 191, 0.1);
+}
+
+.quiz-title {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 24px;
+  color: var(--text-main);
+}
+
+.quiz-btn {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 16px;
+  padding: 16px 32px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 15px rgba(123, 44, 191, 0.3);
+}
+
+.quiz-btn:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-2px);
+}
+
+.quiz-btn:active {
+  transform: translateY(0);
+}
+
+.quiz-input {
+	width: 100%;
+	  padding: 14px 20px;
+	  margin-bottom: 16px;
+	  border: 2px solid rgba(123, 44, 191, 0.15);
+	  border-radius: 12px;
+	  background-color: #f8f9fa;
+	  font-size: 16px;
+	  color: var(--text-main);
+	  box-sizing: border-box;
+	  transition: all 0.2s ease;
+}
+
+.quiz-input:focus {
+  outline: none;
+  border-color: var(--primary-color); 
+  background-color: #ffffff;
+  box-shadow: 0 0 10px rgba(123, 44, 191, 0.1);
+}
+
+.tab-container {
+  display: flex;
+  background-color: rgba(123, 44, 191, 0.06);
+  padding: 6px;
+  border-radius: 14px;
+  margin-bottom: 24px;
+}
+
+.tab-btn {
+  
+  background-color: #ffffff;
+  color: var(--primary-color);
+  border: none;
+  border-radius: 16px;
+  padding: 16px 32px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.tab-btn.active {
+  background-color: var(--primary-color);
+  color: white;
+  box-shadow: 0 4px 15px rgba(123, 44, 191, 0.3);
+}
